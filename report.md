@@ -1,15 +1,15 @@
 # Lake Michigan Wing Foil Conditions & Recommendations
 
-**Issued:** Wed, Dec 30 2026, 5:05 PM CDT  
-**Window:** Wed Dec 30 -> Sat Jan 2, 2027  
+**Issued:** Thu, Dec 31 2026, 12:34 PM CDT  
+**Window:** Thu Dec 31 -> Sun Jan 3, 2027  
 **Profiles:** Early Progressor (14-28 kt, inland-first, flat) · Experienced (14-39 kt, waves >2 ft, no storm hours)
 
 ---
 
 ## Summary
 
-Next window: **Thursday at Pere Marquette, Muskegon MI** — 9-15 kt G24.
- Early Progressor: no suitable day in range (inland stays under 16 kt or it's too wavy).
+Next window: **today at Greenwood Beach, Evanston IL** — 10-14 kt G20.
+ Early Progressor: **today at Greenwood Beach, Evanston IL** (10-14 kt, flat).
 
 **Color key:** 🟢 sailable · ⚠️ sailable with a caveat (storm hours) · ⚪ not sailable. Times are CDT.
 
@@ -19,40 +19,40 @@ Next window: **Thursday at Pere Marquette, Muskegon MI** — 9-15 kt G24.
 
 | Location | Water temp |
 |---|---|
-| Montrose | [38&deg;F](https://www.glerl.noaa.gov/metdata/chi/) |
+| Montrose | [39&deg;F](https://www.glerl.noaa.gov/metdata/chi/) |
 | Waukegan Buoy | — |
 | Winthrop Harbor Buoy | — |
 | Wilmette Buoy | [live reading](https://iiseagrant.org/wilmettebuoy/) |
-| Chicago Crib | [41&deg;F](https://www.glerl.noaa.gov/metdata/chi/) |
+| Chicago Crib | [42&deg;F](https://www.glerl.noaa.gov/metdata/chi/) |
 | Michigan City | [43&deg;F](https://forecast.weather.gov/product.php?issuedby=lot&product=omr&site=lot) |
 
-*Source: NWS Chicago Southern Lake Michigan Water Temperatures, issued 925 AM CST Wed Dec 30 2026.*
+*Source: NWS Chicago Southern Lake Michigan Water Temperatures, issued 902 AM CST Thu Dec 31 2026.*
 
 ---
 
 ## Experienced — next 4 days
 
-| Spot (faces) | Today 12/30 | Thu 12/31 | Fri 1/1 | Sat 1/2 |
+| Spot (faces) | Today 12/31 | Fri 1/1 | Sat 1/2 | Sun 1/3 |
 |---|---|---|---|---|
-| [Gillson Beach, Wilmette IL](https://iiseagrant.org/wilmettebuoy/) (ENE/NE) | ⚪ SSW is offshore/cross here | ⚪ SSW is offshore/cross here | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| [Greenwood Beach, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| [Montrose Beach, Chicago IL](https://www.glerl.noaa.gov/metdata/chi/) (SE/S) | ⚪ SW is offshore/cross here | ⚪ SSW is offshore/cross here | ⚪ NW is offshore/cross here | ⚪ wind only briefly in range |
-| [Waukegan Beach, Waukegan IL](https://www.ndbc.noaa.gov/station_page.php?station=45186) (E) | ⚪ SSW is offshore/cross here | ⚪ SSW is offshore/cross here | ⚪ NNW is offshore/cross here | ⚪ wind only briefly in range |
-| [Miller Beach, Gary IN](https://www.ndbc.noaa.gov/station_page.php?station=bhri3) (N) | ⚪ wind only briefly in range | ⚪ S is offshore/cross here | ⚪ WSW is offshore/cross here | ⚪ ENE is offshore/cross here |
-| Wolf Lake, Hammond IN (inland) | ⚪ wind only briefly in range (SW/SSW — prime here) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| [Lake Andrea, Pleasant Prairie WI](https://forecast.weather.gov/data/obhistory/KENW.html) (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| Silver Beach, St. Joseph MI (W/NW) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ ENE is offshore/cross here |
-| Pere Marquette, Muskegon MI (W/WSW) | ⚪ wind only briefly in range | 🟢 9-15 kt G24 · peak 12–2pm | ⚪ wind only briefly in range | ⚪ E is offshore/cross here |
+| [Gillson Beach, Wilmette IL](https://iiseagrant.org/wilmettebuoy/) (ENE/NE) | ⚪ SSW is offshore/cross here | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ SE is offshore/cross here (SE — sail Greenwood instead) |
+| [Greenwood Beach, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | 🟢 10-14 kt G20 · peak 11am–1pm | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 15-17 kt G22, ~4 ft wave day · Evening |
+| [Montrose Beach, Chicago IL](https://www.glerl.noaa.gov/metdata/chi/) (SE/S) | ⚪ SSW is offshore/cross here | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 15-16 kt G22, ~4 ft wave day · Morning |
+| [Waukegan Beach, Waukegan IL](https://www.ndbc.noaa.gov/station_page.php?station=45186) (E) | ⚪ SSW is offshore/cross here | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 15-16 kt G23, ~4 ft wave day · Morning |
+| [Miller Beach, Gary IN](https://www.ndbc.noaa.gov/station_page.php?station=bhri3) (N) | ⚪ S is offshore/cross here | ⚪ NNW is offshore/cross here | ⚪ E is offshore/cross here | ⚪ SE is offshore/cross here |
+| Wolf Lake, Hammond IN (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 12-14 kt G20 · Morning |
+| [Lake Andrea, Pleasant Prairie WI](https://forecast.weather.gov/data/obhistory/KENW.html) (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 11-14 kt G24 · Afternoon |
+| Silver Beach, St. Joseph MI (W/NW) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ E is offshore/cross here | ⚪ SE is offshore/cross here |
+| Pere Marquette, Muskegon MI (W/WSW) | 🟢 9-14 kt G23 · peak 12–2pm | ⚪ wind only briefly in range | ⚪ E is offshore/cross here | ⚪ SE is offshore/cross here |
 
 ## Early Progressor — next 4 days
 
-| Spot (faces) | Today 12/30 | Thu 12/31 | Fri 1/1 | Sat 1/2 |
+| Spot (faces) | Today 12/31 | Fri 1/1 | Sat 1/2 | Sun 1/3 |
 |---|---|---|---|---|
-| [Lake Andrea, Pleasant Prairie WI](https://forecast.weather.gov/data/obhistory/KENW.html) (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| Wolf Lake, Hammond IN (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range |
-| [Waukegan Beach, Waukegan IL](https://www.ndbc.noaa.gov/station_page.php?station=45186) (E) | ⚪ SSW is offshore/cross here | ⚪ SSW is offshore/cross here | ⚪ NNW is offshore/cross here | ⚪ wind only briefly in range |
-| [Greenwood Beach, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ too wavy to progress |
-| [Northwestern Sailing Center, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | ⚪ SW is offshore/cross here | ⚪ SSW is offshore/cross here | ⚪ NW is offshore/cross here | ⚪ too wavy to progress |
+| [Lake Andrea, Pleasant Prairie WI](https://forecast.weather.gov/data/obhistory/KENW.html) (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 11-14 kt, flat · Afternoon |
+| Wolf Lake, Hammond IN (inland) | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ wind only briefly in range | 🟢 12-14 kt, flat · Morning |
+| [Waukegan Beach, Waukegan IL](https://www.ndbc.noaa.gov/station_page.php?station=45186) (E) | ⚪ SSW is offshore/cross here | ⚪ wind only briefly in range | ⚪ wind only briefly in range | ⚪ too wavy to progress |
+| [Greenwood Beach, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | 🟢 10-14 kt, flat · peak 11am–1pm | ⚪ wind only briefly in range | ⚪ too wavy to progress | ⚪ too wavy to progress |
+| [Northwestern Sailing Center, Evanston IL](https://www.glerl.noaa.gov/metdata/chi/) (E) | ⚪ SSW is offshore/cross here | ⚪ N is offshore/cross here | ⚪ too wavy to progress | ⚪ too wavy to progress |
 
 ---
 
